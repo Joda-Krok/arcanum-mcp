@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Joda-Krok/arcanum-astrology",
+  "title": "Arcanum.Life Astrology",
+  "description": "Natal charts, synastry, transits, horoscopes, Tarot, Vedic charts and numerology (NASA JPL DE440).",
+  "version": "1.0.0",
+  "websiteUrl": "https://arcanum.life/en/api/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.arcanum.life/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Arcanum.Life API key. Free key (500 requests/month): Telegram @ArcanumLifeAI, command /apikey",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
