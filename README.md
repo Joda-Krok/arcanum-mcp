@@ -1,5 +1,7 @@
 # Arcanum.Life Astrology — remote MCP server
 
+[![Arcanum.Life Astrology MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/io.github.Joda-Krok/arcanum-astrology/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Joda-Krok/arcanum-astrology)
+
 Exact astrology calculations for AI agents, over the [Model Context Protocol](https://modelcontextprotocol.io).
 Your agent stops guessing planet positions and gets them from an ephemeris instead.
 
@@ -7,6 +9,7 @@ Your agent stops guessing planet positions and gets them from an ephemeris inste
 - **Auth:** header `X-API-Key` (or `Authorization: Bearer <key>`)
 - **Free key:** 500 requests/month — Telegram [@ArcanumLifeAI](https://t.me/ArcanumLifeAI?start=apikey), command `/apikey`
 - **Registry:** `io.github.Joda-Krok/arcanum-astrology` in the [official MCP Registry](https://registry.modelcontextprotocol.io)
+- **Glama:** [connector page](https://glama.ai/mcp/connectors/io.github.Joda-Krok/arcanum-astrology)
 - **Website and REST docs:** [arcanum.life/en/api](https://arcanum.life/en/api/) · [Swagger](https://api.arcanum.life/docs)
 
 Ephemerides: NASA JPL DE440 (planets within 2″ of Swiss Ephemeris on 500 random charts 1850–2150). No AGPL code,
