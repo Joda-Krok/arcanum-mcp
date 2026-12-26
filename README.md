@@ -34,6 +34,12 @@ so results can be used in closed commercial apps.
 | `moon_phase` | Phase, illumination, tithi, next new and full moon | Free |
 | `lunar_calendar` | Lunar calendar for up to 62 days | Pro |
 | `griha_pravesh_dates` | Auspicious housewarming dates (Muhurta Chintamani) | Pro |
+| `event_muhurta_dates` | Auspicious days for travel, marriage, business, buying, building, haircut, sowing (with tarabala and chandrabala) | Pro |
+| `vedic_porutham` | South Indian ten Porutham matching with Rajju and Vedha | Pro |
+| `yogini_dasha` | Yogini dasha (36-year cycle) with antardashas | Pro |
+| `ashtottari_dasha` | Ashtottari dasha (108 years, BPHS ch. 47) with antardashas | Pro |
+| `varshaphal` | Tajika annual chart: solar return, year lagna, Muntha, pancha adhikari | Pro |
+| `prashna` | Horary chart for the moment of a question with classical indicators | Pro |
 | `find_place` | Coordinates and IANA time zone by place name (GeoNames) | Free |
 
 All tools are read-only. Tip for agents: call `find_place` first to get latitude, longitude and time zone of a birth place.
